@@ -1,0 +1,1 @@
+OPcupo realziar una pwa rapida para un app que sea regisrar puntos por jugador donde peuda defirniu nobre d ejugar y puntos iniciale spor defecto 0 y que vaya por rondas, ademas de eso que guarde el hisotrioc de las rondas para saber quien es el ganador de mas rondas, algo de spa y muy chevere
